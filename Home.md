@@ -1,0 +1,1 @@
+1. [Master Thesis WU](https://github.com/PankoAliaksandr/Master-Thesis-WU/blob/master/Aliaksandr_Panko_Master_Thesis.pdf)
